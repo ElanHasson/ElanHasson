@@ -1,6 +1,5 @@
 ### Hi there 👋
 
-- 😄 Pronouns: him/him/his
 - 🔭 I’m currently working on @digitalocean's [Serverless Products](https://www.digitalocean.com/products/app-platform/?refcode=0759a4937a7a&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=CopyPaste)
 - How to reach me: 🐘 <a href="https://publicsquare.global/@elan" target="_blank" title="@elan@publicsquare.global on Mastodon">@elan @publicsquare.global on Mastodon</a>
 <!--
