@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-- 🔭 I’m currently working on @digitalocean's [Managed Agents](https://www.digitalocean.com/products/managed-agents)
+🔭 I’m currently working on @digitalocean's [Managed Agents](https://www.digitalocean.com/products/managed-agents)
 
 <!--
 **ElanHasson/ElanHasson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
